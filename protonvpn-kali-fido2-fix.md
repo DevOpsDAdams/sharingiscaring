@@ -194,7 +194,8 @@ protonvpn-app
 
 - This is a locally verified workaround for the specific startup error above, not an official Proton VPN fix or a general solution for every launch failure.
 - The repair modifies a system Python package directory. A future package upgrade or reinstall may overwrite the link.
-- Successful GUI startup was confirmed; VPN tunnel connectivity and other application functions were not documented as part of this troubleshooting session.
+- Successful GUI startup was confirmed. 
+- Confirmed VPN routing with terminal command `curl -s icanhazip.com`. This returned the VPN routed IP, not my ISP provided IP.
 
 ## Conclusion
 
